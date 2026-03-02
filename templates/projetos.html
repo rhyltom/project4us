@@ -10,7 +10,11 @@
 
         {% for projeto in projetos %}
             <div class="card">
-                <h2>{{ projeto.titulo }}</h2>
+                <h2>
+                    <a href="/projetos/{{ projeto.id }}">
+                        {{ projeto.titulo }}
+                    </a>
+                </h2>
                 <p>{{ projeto.descricao }}</p>
             </div>
         {% endfor %}

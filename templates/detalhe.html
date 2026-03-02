@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ projeto.titulo }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>{{ projeto.titulo }}</h1>
+        <p>{{ projeto.descricao }}</p>
+
+        <div class="card">
+            <p>{{ projeto.detalhes }}</p>
+        </div>
+
+        <a href="/projetos">Voltar aos projetos</a>
+    </div>
+</body>
+</html>
