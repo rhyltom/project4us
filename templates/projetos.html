@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Projetos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Meus Projetos 🚀</h1>
+
+        {% for projeto in projetos %}
+            <div class="card">
+                <h2>{{ projeto.titulo }}</h2>
+                <p>{{ projeto.descricao }}</p>
+            </div>
+        {% endfor %}
+
+        <a href="/">Voltar</a>
+    </div>
+</body>
+</html>
